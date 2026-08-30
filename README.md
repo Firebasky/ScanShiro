@@ -1,3 +1,5 @@
+
+
 # ScanShiro
 
 >把去年写的ShiroScan 给重构了一下
@@ -15,7 +17,7 @@
 ```java
 <1.2.4   shiro550
 <1.4.2   shiro721 https://cloud.tencent.com/developer/article/1944738 需要成功登录(目前还没有添加
->1.4.2   换加密方法 aes cmg
+>1.4.2   换加密方法 AES/GCM
 ```
 
 ## 使用
@@ -45,4 +47,3 @@ java -jar ScanShiro.jar -p payload.ser -c kPH+bIxk5D2deZiIxcaaaA==
 
   1. 少部分环境存在shiro rememberMe参数为于post请求中 等待解决
   2. 经过大量测试,发现当跑批量的时候小几率出现连接异常的问题.所以为了保证工具准确性建议提前测试目标连接情况
-
